@@ -1,5 +1,9 @@
 # Internship Scraper
 
+![Excel results sheet with role, company, location, work mode, term, posted date, source and link](assets/demo.png)
+
+<sub>The layout of the Excel export. These postings are invented sample rows, not search results.</sub>
+
 An AI skill that searches LinkedIn and Indeed for internship and co-op postings, shows them in a table, and exports them to Excel when you ask.
 
 Version 20261021
